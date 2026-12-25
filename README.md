@@ -23,16 +23,16 @@ The application brings together core financial management features and a quest-b
 ## Screenshots
 
 ### Dashboard
-![Finance Forge Dashboard](assets/screenshots/dashboard.webp)
+![Finance Forge Dashboard](assets/screenshots/dashboard.png)
 
 ### Transaction Logging
-![Transaction Logging](assets/screenshots/transaction-logging.webp)
+![Transaction Logging](assets/screenshots/transaction-logging.png)
 
 ### Quest System
-![Quest System](assets/screenshots/quest-system.webp)
+![Quest System](assets/screenshots/quest-system.png)
 
 ### Budgeting Quiz
-![Budgeting Quiz](assets/screenshots/budgeting-quiz.webp)
+![Budgeting Quiz](assets/screenshots/budgeting-quiz.png)
 
 ## Tech Stack
 
