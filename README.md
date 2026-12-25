@@ -19,6 +19,20 @@ The application brings together core financial management features and a quest-b
 - **Budget Management:** Create and monitor budgets.
 - **Quest System:** Progress through 10 financial quests designed to make personal finance more interactive.
 - **Gamified Experience:** Combine financial management with game-inspired progression and an interactive interface.
+  
+## Screenshots
+
+### Dashboard
+![Finance Forge Dashboard](assets/screenshots/dashboard.webp)
+
+### Transaction Logging
+![Transaction Logging](assets/screenshots/transaction-logging.webp)
+
+### Quest System
+![Quest System](assets/screenshots/quest-system.webp)
+
+### Budgeting Quiz
+![Budgeting Quiz](assets/screenshots/budgeting-quiz.webp)
 
 ## Tech Stack
 
